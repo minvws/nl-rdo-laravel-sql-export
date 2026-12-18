@@ -1,0 +1,47 @@
+publiccodeYmlVersion: "0.8"
+name: Laravel SQL Exporter
+url: https://github.com/minvws/nl-rdo-laravel-sql-export
+softwareType: library
+developmentStatus: stable
+
+platforms:
+  - web
+
+categories:
+  - it-development
+
+organisation:
+  uri: https://github.com/minvws
+  name: Ministerie van Volksgezondheid, Welzijn en Sport
+
+description:
+  en:
+    localisedName: Laravel SQL Exporter
+    shortDescription: >-
+      Laravel package that exports Laravel database migrations to SQL files.
+    longDescription: |
+      Laravel SQL Exporter is a slim Laravel package that exports your Laravel
+      database migrations to an SQL file. It adds an Artisan command that runs
+      the new migrations against the configured database, records the executed
+      queries and writes them to a timestamped SQL migration file. The location
+      of the Laravel migrations and of the SQL output can be configured.
+    documentation: https://github.com/minvws/nl-rdo-laravel-sql-export#readme
+    features:
+      - Artisan command to export Laravel migrations to SQL
+      - Exports only migrations newer than the last exported one
+      - Configurable migrations and output paths
+      - Configurable list of queries to exclude from the export
+
+legal:
+  license: EUPL-1.2
+  mainCopyrightOwner: Ministerie van Volksgezondheid, Welzijn en Sport
+
+maintenance:
+  type: internal
+  contacts:
+    - name: Ministerie van Volksgezondheid, Welzijn en Sport
+
+localisation:
+  localisationReady: false
+  availableLanguages:
+    - en
